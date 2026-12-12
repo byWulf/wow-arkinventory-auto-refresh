@@ -1,17 +1,17 @@
 -- ArkInventory Auto Refresh
 --
--- Items sometimes end up in the wrong category because their data (tooltip, rule data from TSM,
--- Pawn, RestedXP ...) was not ready when the window was drawn. A left click on ArkInventory's
--- "Refresh" button fixes that.
+-- While an ArkInventory window is open, ArkInventory does not move new items to the bar their
+-- category belongs to; they stay in the slot where they appeared until the window is redrawn,
+-- e.g. by a left click on ArkInventory's "Refresh" button.
 --
 -- This addon does the same left click 0.1, 1 and 2 seconds (DELAYS) after the bags changed
--- (looting, buying, selling, mail, moving items ...), so items whose data loads a bit later are
--- sorted too. It never redraws a window while the mouse is over it, an item is on the cursor,
--- edit mode is on, you are in combat or the window is being drawn anyway; it waits until it can,
--- and refreshes that became due in the meantime are done as one. Closed windows are refreshed
--- when they are opened.
+-- (looting, buying, selling, mail, moving items ...), so new items land on the right bar even if
+-- the window stays open. It never redraws a window while the mouse is over it, an item is on the
+-- cursor, edit mode is on, you are in combat or the window is being drawn anyway; it waits until
+-- it can, and refreshes that became due in the meantime are done as one. Closed windows are
+-- refreshed when they are opened.
 
-local DELAYS = { 0.1, 1, 2 } -- seconds after the last bag change, gives item data time to load
+local DELAYS = { 0.1, 1, 2 } -- seconds after the last bag change
 
 local pending = { } -- loc_id -> list of GetTime( ) values at which a refresh is due
 

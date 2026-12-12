@@ -8,7 +8,7 @@ All documentation in this repository (README, AGENTS.md, code comments, commit m
 
 WoW addon `ArkInventoryAutoRefresh` ("ArkInventory Auto Refresh"): shortly after the bags change, it does what a left click on ArkInventory's Refresh button does, for every open ArkInventory window, but never while the mouse is over that window.
 
-Background: ArkInventory draws a window right after a bag update. Items whose data is not ready yet (item info, tooltip, rule data from other addons like TSM or Pawn) can end up in the default category: a rule result of `nil` ("not ready") is not cached, the item falls back to its default category, and nothing redraws the window later once ArkInventory's own retries (config option "retry", default 5) are used up. A left click on Refresh (`retryCount = 0` and `ArkInventory.Frame_Main_Generate(loc_id, ArkInventory.Const.Window.Draw.Recalculate)`) fixes it; it does not clear the category cache (only the right-click menu's "Reload" calls `ArkInventory.ItemCacheClear()`).
+Background: while an ArkInventory window is open, ArkInventory does not move new items to the bar their category belongs to; after a bag update they stay in the slot where they appeared until the window is recalculated. A left click on Refresh does that: `retryCount = 0` and `ArkInventory.Frame_Main_Generate(loc_id, ArkInventory.Const.Window.Draw.Recalculate)` (it does not clear the category cache; only the right-click menu's "Reload" calls `ArkInventory.ItemCacheClear()`).
 
 - `ArkInventoryAutoRefresh.toc`: addon manifest, interface `16001` (WoW Forever only, Classic Era is not supported), requires `ArkInventory`, no SavedVariables
 - `ArkInventoryAutoRefresh.lua`:

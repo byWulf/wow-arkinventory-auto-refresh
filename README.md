@@ -2,9 +2,9 @@
 
 Stop clicking [ArkInventory](https://www.curseforge.com/wow/addons/ark-inventory)'s Refresh button.
 
-Sometimes a new item lands in the wrong category of the ArkInventory window, because the game had not loaded the item's data yet when the window was drawn. This happens most with categories built from rules that read other addons' data, e.g. prices from TradeSkillMaster or upgrades from Pawn. A left click on ArkInventory's Refresh button sorts it correctly.
+While the ArkInventory window is open, ArkInventory does not move new items to the bar their category belongs to. A newly looted or bought item simply stays in the slot where it appeared until the window is redrawn, e.g. by a left click on ArkInventory's Refresh button.
 
-This addon does that left click for you: shortly after your bags change (looting, buying, selling, mail, crafting, moving items) it refreshes the open ArkInventory windows, 0.1, 1 and 2 seconds after the change, so items whose data takes a moment to load are sorted too.
+This addon does that left click for you: shortly after your bags change (looting, buying, selling, mail, crafting, moving items) it refreshes the open ArkInventory windows, 0.1, 1 and 2 seconds after the change. So new items land on the right bar even if the ArkInventory window stays open the whole time.
 
 It never rearranges a window under your mouse. A refresh waits while:
 
