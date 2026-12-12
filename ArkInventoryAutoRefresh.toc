@@ -5,6 +5,7 @@
 ## Author: byWulf
 ## Version: @project-version@
 ## X-License: MIT
+## X-Curse-Project-ID: 1869512
 ## IconTexture: Interface\Icons\Spell_Frost_Stun
 ## RequiredDeps: ArkInventory
 
