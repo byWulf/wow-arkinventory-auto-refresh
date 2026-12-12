@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: ArkInventory Auto Refresh
+## Notes: Refreshes ArkInventory windows shortly after your bags change, so new items land in the right category, but never while the mouse is over the window
+## Notes-deDE: Aktualisiert ArkInventory-Fenster kurz nach jeder Taschenänderung, damit neue Items in der richtigen Kategorie landen, aber nie solange die Maus über dem Fenster ist
+## Author: byWulf
+## Version: @project-version@
+## X-License: MIT
+## IconTexture: Interface\Icons\Spell_Frost_Stun
+## RequiredDeps: ArkInventory
+
+ArkInventoryAutoRefresh.lua

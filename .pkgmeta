@@ -1,0 +1,8 @@
+package-as: ArkInventoryAutoRefresh
+
+ignore:
+  - AGENTS.md
+  - CLAUDE.md
+
+required-dependencies:
+  - ark-inventory
